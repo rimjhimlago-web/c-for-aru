@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Happy Chocolate Day Arushi 🍫</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(120deg,#4b2e2b,#a47148);
+  color:white;
+}
+.page{
+  display:none;
+  height:100vh;
+  width:100%;
+  text-align:center;
+  padding:40px 20px;
+  box-sizing:border-box;
+}
+.page.active{display:block;}
+h1{font-size:2.2em;margin-bottom:20px;}
+p{font-size:1.2em;line-height:1.8;}
+button{
+  padding:12px 30px;
+  font-size:1.1em;
+  border:none;
+  border-radius:25px;
+  background:#ffcc70;
+  color:#4a2c1a;
+  cursor:pointer;
+}
+.nav{
+  position:fixed;
+  bottom:20px;
+  width:100%;
+  text-align:center;
+}
+</style>
+</head>
+<body>
+
+<div class="page active" id="page0">
+  <h1>🍫 Happy Chocolate Day 🍫</h1>
+  <p>Arushi 🌸<br>तुम्हारे लिए एक मीठा सा एहसास</p>
+</div>
+
+<div class="page" id="page1">
+  <p>चॉकलेट की तरह मीठी है तुम्हारी मुस्कान,<br>जो हर उदासी को खुशी में बदल दे।</p>
+</div>
+
+<div class="page" id="page2">
+  <p>जैसे चॉकलेट हर पल को खास बना देती है,<br>वैसे ही तुम्हारी मौजूदगी सब कुछ खूबसूरत बना देती है।</p>
+</div>
+
+<div class="page" id="page3">
+  <p>Chocolate Day पर बस यही कहना है,<br>तुम रहो तो हर दिन मीठा लगता है 🍫</p>
+</div>
+
+<div class="page" id="page4">
+  <h1>❤️ For You, Arushi ❤️</h1>
+  <p>हमेशा खुश रहो,<br>और यूँ ही मुस्कुराती रहो 😊</p>
+</div>
+
+<div class="nav">
+  <button onclick="nextPage()">Next ➜</button>
+</div>
+
+<script>
+let current = 0;
+function nextPage(){
+  if(current < 4){
+    document.getElementById('page'+current).classList.remove('active');
+    current++;
+    document.getElementById('page'+current).classList.add('active');
+  }
+}
+</script>
+
+</body>
+</html>
